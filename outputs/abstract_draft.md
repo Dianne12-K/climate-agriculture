@@ -23,7 +23,7 @@ Models were evaluated with spatial block cross-validation. We then projected the
 2041-2070 using five CMIP6 models under SSP1-2.6, SSP3-7.0 and SSP5-8.5, giving 40
 ensemble members per scenario.
 
-Algorithm choice dominated skill. Tree ensembles reached R² 0.34-0.39, against
+Algorithm choice dominated skill. Tree ensembles reached R² 0.31-0.39, against
 0.15-0.26 for GLM and GAM. Adding soil, satellite and terrain data together added
 0.05-0.10. A leakage test showed that part of the NDVI gain reflects the crop itself.
 Random cross-validation roughly doubled apparent machine-learning skill (R² 0.70 vs
