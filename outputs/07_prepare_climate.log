@@ -1,0 +1,21 @@
+Running: climate
+
+A. Climate
+  baseline: 29 bands
+  GFDL-ESM4_ssp126: 29 bands
+  GFDL-ESM4_ssp370: 29 bands
+  GFDL-ESM4_ssp585: 29 bands
+  IPSL-CM6A-LR_ssp126: 29 bands
+  IPSL-CM6A-LR_ssp370: 29 bands
+  IPSL-CM6A-LR_ssp585: 29 bands
+  MPI-ESM1-2-HR_ssp126: 29 bands
+  MPI-ESM1-2-HR_ssp370: 29 bands
+  MPI-ESM1-2-HR_ssp585: 29 bands
+  MRI-ESM2-0_ssp126: 29 bands
+  MRI-ESM2-0_ssp370: 29 bands
+  MRI-ESM2-0_ssp585: 29 bands
+  UKESM1-0-LL_ssp126: 29 bands
+  UKESM1-0-LL_ssp370: 29 bands
+  UKESM1-0-LL_ssp585: 29 bands
+
+Done in 9.0 min. See outputs/07_predictors_summary.md

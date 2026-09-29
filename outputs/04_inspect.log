@@ -1,0 +1,184 @@
+9 WorldCereal tiles found
+Kenya boundary CRS EPSG:4326, counties 47, AEZ CRS EPSG:4326
+  counting 12048_tc-annual_temporarycrops_2020-11-05_2021-11-05_classification.tif
+    block row 1/98 (3 s)    block row 2/98 (3 s)    block row 3/98 (3 s)    block row 4/98 (3 s)    block row 5/98 (3 s)    block row 6/98 (3 s)    block row 7/98 (5 s)    block row 8/98 (5 s)    block row 9/98 (5 s)    block row 10/98 (5 s)    block row 11/98 (5 s)    block row 12/98 (5 s)    block row 13/98 (7 s)    block row 14/98 (7 s)    block row 15/98 (7 s)    block row 16/98 (7 s)    block row 17/98 (7 s)    block row 18/98 (8 s)    block row 19/98 (9 s)    block row 20/98 (9 s)    block row 21/98 (9 s)    block row 22/98 (10 s)    block row 23/98 (10 s)    block row 24/98 (10 s)    block row 25/98 (12 s)    block row 26/98 (13 s)    block row 27/98 (13 s)    block row 28/98 (13 s)    block row 29/98 (13 s)    block row 30/98 (13 s)    block row 31/98 (15 s)    block row 32/98 (15 s)    block row 33/98 (16 s)    block row 34/98 (16 s)    block row 35/98 (17 s)    block row 36/98 (18 s)    block row 37/98 (19 s)    block row 38/98 (19 s)    block row 39/98 (20 s)    block row 40/98 (20 s)    block row 41/98 (22 s)    block row 42/98 (22 s)    block row 43/98 (24 s)    block row 44/98 (24 s)    block row 45/98 (24 s)    block row 46/98 (25 s)    block row 47/98 (27 s)    block row 48/98 (27 s)    block row 49/98 (29 s)    block row 50/98 (30 s)    block row 51/98 (30 s)    block row 52/98 (30 s)    block row 53/98 (32 s)    block row 54/98 (32 s)    block row 55/98 (33 s)    block row 56/98 (33 s)    block row 57/98 (34 s)    block row 58/98 (34 s)    block row 59/98 (35 s)    block row 60/98 (35 s)    block row 61/98 (38 s)    block row 62/98 (38 s)    block row 63/98 (40 s)    block row 64/98 (40 s)    block row 65/98 (40 s)    block row 66/98 (40 s)    block row 67/98 (42 s)    block row 68/98 (42 s)    block row 69/98 (42 s)    block row 70/98 (43 s)    block row 71/98 (44 s)    block row 72/98 (44 s)    block row 73/98 (45 s)    block row 74/98 (45 s)    block row 75/98 (46 s)    block row 76/98 (46 s)    block row 77/98 (46 s)    block row 78/98 (48 s)    block row 79/98 (48 s)    block row 80/98 (48 s)    block row 81/98 (48 s)    block row 82/98 (48 s)    block row 83/98 (48 s)    block row 84/98 (48 s)    block row 85/98 (49 s)    block row 86/98 (49 s)    block row 87/98 (49 s)    block row 88/98 (49 s)    block row 89/98 (49 s)    block row 90/98 (49 s)    block row 91/98 (50 s)    block row 92/98 (50 s)    block row 93/98 (50 s)    block row 94/98 (50 s)    block row 95/98 (50 s)    block row 96/98 (50 s)    block row 97/98 (50 s)    block row 98/98 (50 s)Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+  counting 12048_tc-maize-main_maize_2020-09-02_2021-06-09_classification.tif
+    block row 1/98 (4 s)    block row 2/98 (4 s)    block row 3/98 (4 s)    block row 4/98 (4 s)    block row 5/98 (4 s)    block row 6/98 (4 s)    block row 7/98 (6 s)    block row 8/98 (6 s)    block row 9/98 (6 s)    block row 10/98 (6 s)    block row 11/98 (6 s)    block row 12/98 (6 s)    block row 13/98 (8 s)    block row 14/98 (8 s)    block row 15/98 (9 s)    block row 16/98 (9 s)    block row 17/98 (9 s)    block row 18/98 (9 s)    block row 19/98 (11 s)    block row 20/98 (11 s)    block row 21/98 (11 s)    block row 22/98 (11 s)    block row 23/98 (12 s)    block row 24/98 (12 s)    block row 25/98 (14 s)    block row 26/98 (14 s)    block row 27/98 (14 s)    block row 28/98 (16 s)    block row 29/98 (16 s)    block row 30/98 (17 s)    block row 31/98 (17 s)    block row 32/98 (18 s)    block row 33/98 (18 s)    block row 34/98 (20 s)    block row 35/98 (21 s)    block row 36/98 (22 s)    block row 37/98 (22 s)    block row 38/98 (22 s)    block row 39/98 (23 s)    block row 40/98 (25 s)    block row 41/98 (27 s)    block row 42/98 (27 s)    block row 43/98 (28 s)    block row 44/98 (29 s)    block row 45/98 (29 s)    block row 46/98 (31 s)    block row 47/98 (32 s)    block row 48/98 (32 s)    block row 49/98 (33 s)    block row 50/98 (34 s)    block row 51/98 (34 s)    block row 52/98 (37 s)    block row 53/98 (38 s)    block row 54/98 (38 s)    block row 55/98 (38 s)    block row 56/98 (39 s)    block row 57/98 (39 s)    block row 58/98 (42 s)    block row 59/98 (42 s)    block row 60/98 (43 s)    block row 61/98 (44 s)    block row 62/98 (45 s)    block row 63/98 (46 s)    block row 64/98 (46 s)    block row 65/98 (47 s)    block row 66/98 (48 s)    block row 67/98 (49 s)    block row 68/98 (49 s)    block row 69/98 (50 s)    block row 70/98 (50 s)    block row 71/98 (52 s)    block row 72/98 (52 s)    block row 73/98 (52 s)    block row 74/98 (52 s)    block row 75/98 (54 s)    block row 76/98 (54 s)    block row 77/98 (54 s)    block row 78/98 (55 s)    block row 79/98 (55 s)    block row 80/98 (55 s)    block row 81/98 (55 s)    block row 82/98 (55 s)    block row 83/98 (55 s)    block row 84/98 (55 s)    block row 85/98 (56 s)    block row 86/98 (56 s)    block row 87/98 (56 s)    block row 88/98 (56 s)    block row 89/98 (56 s)    block row 90/98 (56 s)    block row 91/98 (57 s)    block row 92/98 (57 s)    block row 93/98 (57 s)    block row 94/98 (57 s)    block row 95/98 (57 s)    block row 96/98 (57 s)    block row 97/98 (57 s)    block row 98/98 (57 s)Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+  counting 12048_tc-maize-second_maize_2021-01-31_2021-06-17_classification.tif
+    block row 1/98 (3 s)    block row 2/98 (3 s)    block row 3/98 (3 s)    block row 4/98 (3 s)    block row 5/98 (3 s)    block row 6/98 (3 s)    block row 7/98 (5 s)    block row 8/98 (5 s)    block row 9/98 (5 s)    block row 10/98 (5 s)    block row 11/98 (5 s)    block row 12/98 (5 s)    block row 13/98 (7 s)    block row 14/98 (7 s)    block row 15/98 (7 s)    block row 16/98 (7 s)    block row 17/98 (7 s)    block row 18/98 (8 s)    block row 19/98 (9 s)    block row 20/98 (9 s)    block row 21/98 (10 s)    block row 22/98 (10 s)    block row 23/98 (10 s)    block row 24/98 (10 s)    block row 25/98 (12 s)    block row 26/98 (12 s)    block row 27/98 (12 s)    block row 28/98 (12 s)    block row 29/98 (13 s)    block row 30/98 (13 s)    block row 31/98 (14 s)    block row 32/98 (15 s)    block row 33/98 (15 s)    block row 34/98 (15 s)    block row 35/98 (16 s)    block row 36/98 (17 s)    block row 37/98 (17 s)    block row 38/98 (17 s)    block row 39/98 (18 s)    block row 40/98 (18 s)    block row 41/98 (19 s)    block row 42/98 (19 s)    block row 43/98 (20 s)    block row 44/98 (20 s)    block row 45/98 (20 s)    block row 46/98 (21 s)    block row 47/98 (21 s)    block row 48/98 (21 s)    block row 49/98 (23 s)    block row 50/98 (23 s)    block row 51/98 (23 s)    block row 52/98 (23 s)    block row 53/98 (24 s)    block row 54/98 (24 s)    block row 55/98 (25 s)    block row 56/98 (25 s)    block row 57/98 (25 s)    block row 58/98 (25 s)    block row 59/98 (26 s)    block row 60/98 (26 s)    block row 61/98 (27 s)    block row 62/98 (27 s)    block row 63/98 (28 s)    block row 64/98 (28 s)    block row 65/98 (28 s)    block row 66/98 (28 s)    block row 67/98 (29 s)    block row 68/98 (29 s)    block row 69/98 (29 s)    block row 70/98 (30 s)    block row 71/98 (30 s)    block row 72/98 (30 s)    block row 73/98 (31 s)    block row 74/98 (31 s)    block row 75/98 (31 s)    block row 76/98 (31 s)    block row 77/98 (31 s)    block row 78/98 (31 s)    block row 79/98 (32 s)    block row 80/98 (32 s)    block row 81/98 (32 s)    block row 82/98 (32 s)    block row 83/98 (32 s)    block row 84/98 (32 s)    block row 85/98 (32 s)    block row 86/98 (32 s)    block row 87/98 (32 s)    block row 88/98 (32 s)    block row 89/98 (32 s)    block row 90/98 (33 s)    block row 91/98 (33 s)    block row 92/98 (33 s)    block row 93/98 (33 s)    block row 94/98 (33 s)    block row 95/98 (33 s)    block row 96/98 (33 s)    block row 97/98 (33 s)    block row 98/98 (33 s)Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+  counting 31114_tc-annual_temporarycrops_2020-07-25_2021-07-25_classification.tif
+    block row 1/82 (2 s)    block row 2/82 (2 s)    block row 3/82 (2 s)    block row 4/82 (2 s)    block row 5/82 (2 s)    block row 6/82 (2 s)    block row 7/82 (2 s)    block row 8/82 (3 s)    block row 9/82 (3 s)    block row 10/82 (3 s)    block row 11/82 (3 s)    block row 12/82 (3 s)    block row 13/82 (3 s)    block row 14/82 (4 s)    block row 15/82 (4 s)    block row 16/82 (4 s)    block row 17/82 (4 s)    block row 18/82 (4 s)    block row 19/82 (5 s)    block row 20/82 (5 s)    block row 21/82 (5 s)    block row 22/82 (5 s)    block row 23/82 (5 s)    block row 24/82 (6 s)    block row 25/82 (6 s)    block row 26/82 (7 s)    block row 27/82 (7 s)    block row 28/82 (7 s)    block row 29/82 (7 s)    block row 30/82 (7 s)    block row 31/82 (8 s)    block row 32/82 (8 s)    block row 33/82 (8 s)    block row 34/82 (8 s)    block row 35/82 (8 s)    block row 36/82 (9 s)    block row 37/82 (9 s)    block row 38/82 (10 s)    block row 39/82 (10 s)    block row 40/82 (10 s)    block row 41/82 (10 s)    block row 42/82 (11 s)    block row 43/82 (12 s)    block row 44/82 (12 s)    block row 45/82 (12 s)    block row 46/82 (12 s)    block row 47/82 (12 s)    block row 48/82 (13 s)    block row 49/82 (15 s)    block row 50/82 (15 s)    block row 51/82 (15 s)    block row 52/82 (15 s)    block row 53/82 (16 s)    block row 54/82 (16 s)    block row 55/82 (17 s)    block row 56/82 (17 s)    block row 57/82 (18 s)    block row 58/82 (18 s)    block row 59/82 (18 s)    block row 60/82 (20 s)    block row 61/82 (22 s)    block row 62/82 (22 s)    block row 63/82 (22 s)    block row 64/82 (22 s)    block row 65/82 (23 s)    block row 66/82 (24 s)    block row 67/82 (26 s)    block row 68/82 (26 s)    block row 69/82 (26 s)    block row 70/82 (27 s)    block row 71/82 (27 s)    block row 72/82 (28 s)    block row 73/82 (29 s)    block row 74/82 (29 s)    block row 75/82 (30 s)    block row 76/82 (30 s)    block row 77/82 (30 s)    block row 78/82 (31 s)    block row 79/82 (33 s)    block row 80/82 (34 s)    block row 81/82 (34 s)    block row 82/82 (34 s)Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+  counting 31114_tc-maize-main_maize_2020-07-27_2021-01-23_classification.tif
+    block row 1/82 (2 s)    block row 2/82 (2 s)    block row 3/82 (2 s)    block row 4/82 (2 s)    block row 5/82 (2 s)    block row 6/82 (2 s)    block row 7/82 (2 s)    block row 8/82 (3 s)    block row 9/82 (3 s)    block row 10/82 (3 s)    block row 11/82 (3 s)    block row 12/82 (3 s)    block row 13/82 (3 s)    block row 14/82 (4 s)    block row 15/82 (4 s)    block row 16/82 (4 s)    block row 17/82 (4 s)    block row 18/82 (5 s)    block row 19/82 (6 s)    block row 20/82 (6 s)    block row 21/82 (6 s)    block row 22/82 (6 s)    block row 23/82 (7 s)    block row 24/82 (7 s)    block row 25/82 (8 s)    block row 26/82 (8 s)    block row 27/82 (8 s)    block row 28/82 (9 s)    block row 29/82 (9 s)    block row 30/82 (10 s)    block row 31/82 (11 s)    block row 32/82 (11 s)    block row 33/82 (11 s)    block row 34/82 (11 s)    block row 35/82 (11 s)    block row 36/82 (12 s)    block row 37/82 (13 s)    block row 38/82 (13 s)    block row 39/82 (14 s)    block row 40/82 (14 s)    block row 41/82 (14 s)    block row 42/82 (15 s)    block row 43/82 (17 s)    block row 44/82 (17 s)    block row 45/82 (17 s)    block row 46/82 (18 s)    block row 47/82 (18 s)    block row 48/82 (19 s)    block row 49/82 (20 s)    block row 50/82 (20 s)    block row 51/82 (21 s)    block row 52/82 (21 s)    block row 53/82 (22 s)    block row 54/82 (24 s)    block row 55/82 (24 s)    block row 56/82 (24 s)    block row 57/82 (25 s)    block row 58/82 (25 s)    block row 59/82 (26 s)    block row 60/82 (28 s)    block row 61/82 (29 s)    block row 62/82 (29 s)    block row 63/82 (30 s)    block row 64/82 (30 s)    block row 65/82 (30 s)    block row 66/82 (32 s)    block row 67/82 (33 s)    block row 68/82 (33 s)    block row 69/82 (33 s)    block row 70/82 (34 s)    block row 71/82 (35 s)    block row 72/82 (36 s)    block row 73/82 (37 s)    block row 74/82 (37 s)    block row 75/82 (37 s)    block row 76/82 (38 s)    block row 77/82 (39 s)    block row 78/82 (40 s)    block row 79/82 (41 s)    block row 80/82 (41 s)    block row 81/82 (41 s)    block row 82/82 (41 s)Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+  counting 31114_tc-maize-second_maize_2021-03-10_2021-07-25_classification.tif
+    block row 1/82 (2 s)    block row 2/82 (2 s)    block row 3/82 (2 s)    block row 4/82 (2 s)    block row 5/82 (2 s)    block row 6/82 (3 s)    block row 7/82 (3 s)    block row 8/82 (3 s)    block row 9/82 (3 s)    block row 10/82 (3 s)    block row 11/82 (3 s)    block row 12/82 (3 s)    block row 13/82 (4 s)    block row 14/82 (4 s)    block row 15/82 (4 s)    block row 16/82 (4 s)    block row 17/82 (5 s)    block row 18/82 (5 s)    block row 19/82 (6 s)    block row 20/82 (6 s)    block row 21/82 (6 s)    block row 22/82 (6 s)    block row 23/82 (6 s)    block row 24/82 (7 s)    block row 25/82 (8 s)    block row 26/82 (8 s)    block row 27/82 (8 s)    block row 28/82 (8 s)    block row 29/82 (8 s)    block row 30/82 (9 s)    block row 31/82 (10 s)    block row 32/82 (10 s)    block row 33/82 (10 s)    block row 34/82 (10 s)    block row 35/82 (10 s)    block row 36/82 (11 s)    block row 37/82 (12 s)    block row 38/82 (12 s)    block row 39/82 (12 s)    block row 40/82 (13 s)    block row 41/82 (13 s)    block row 42/82 (14 s)    block row 43/82 (15 s)    block row 44/82 (15 s)    block row 45/82 (15 s)    block row 46/82 (16 s)    block row 47/82 (16 s)    block row 48/82 (16 s)    block row 49/82 (18 s)    block row 50/82 (18 s)    block row 51/82 (18 s)    block row 52/82 (18 s)    block row 53/82 (19 s)    block row 54/82 (20 s)    block row 55/82 (21 s)    block row 56/82 (21 s)    block row 57/82 (21 s)    block row 58/82 (21 s)    block row 59/82 (22 s)    block row 60/82 (24 s)    block row 61/82 (25 s)    block row 62/82 (25 s)    block row 63/82 (26 s)    block row 64/82 (26 s)    block row 65/82 (26 s)    block row 66/82 (27 s)    block row 67/82 (29 s)    block row 68/82 (29 s)    block row 69/82 (29 s)    block row 70/82 (30 s)    block row 71/82 (30 s)    block row 72/82 (31 s)    block row 73/82 (33 s)    block row 74/82 (33 s)    block row 75/82 (33 s)    block row 76/82 (34 s)    block row 77/82 (34 s)    block row 78/82 (34 s)    block row 79/82 (36 s)    block row 80/82 (37 s)    block row 81/82 (37 s)    block row 82/82 (37 s)Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+  counting 36124_tc-annual_temporarycrops_2020-12-17_2021-12-17_classification.tif
+    block row 1/40 (2 s)    block row 2/40 (2 s)    block row 3/40 (2 s)    block row 4/40 (2 s)    block row 5/40 (2 s)    block row 6/40 (2 s)    block row 7/40 (2 s)    block row 8/40 (3 s)    block row 9/40 (3 s)    block row 10/40 (3 s)    block row 11/40 (3 s)    block row 12/40 (3 s)    block row 13/40 (3 s)    block row 14/40 (3 s)    block row 15/40 (3 s)    block row 16/40 (4 s)    block row 17/40 (4 s)    block row 18/40 (4 s)    block row 19/40 (4 s)    block row 20/40 (4 s)    block row 21/40 (4 s)    block row 22/40 (4 s)    block row 23/40 (4 s)    block row 24/40 (4 s)    block row 25/40 (4 s)    block row 26/40 (5 s)    block row 27/40 (5 s)    block row 28/40 (5 s)    block row 29/40 (5 s)    block row 30/40 (5 s)    block row 31/40 (6 s)    block row 32/40 (6 s)    block row 33/40 (6 s)    block row 34/40 (6 s)    block row 35/40 (6 s)    block row 36/40 (6 s)    block row 37/40 (6 s)    block row 38/40 (6 s)    block row 39/40 (7 s)    block row 40/40 (7 s)Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+  counting 36124_tc-maize-main_maize_2021-04-02_2021-12-17_classification.tif
+    block row 1/40 (2 s)    block row 2/40 (2 s)    block row 3/40 (2 s)    block row 4/40 (2 s)    block row 5/40 (2 s)    block row 6/40 (2 s)    block row 7/40 (2 s)    block row 8/40 (3 s)    block row 9/40 (3 s)    block row 10/40 (3 s)    block row 11/40 (3 s)    block row 12/40 (3 s)    block row 13/40 (3 s)    block row 14/40 (4 s)    block row 15/40 (4 s)    block row 16/40 (4 s)    block row 17/40 (4 s)    block row 18/40 (4 s)    block row 19/40 (4 s)    block row 20/40 (4 s)    block row 21/40 (4 s)    block row 22/40 (4 s)    block row 23/40 (5 s)    block row 24/40 (5 s)    block row 25/40 (5 s)    block row 26/40 (5 s)    block row 27/40 (5 s)    block row 28/40 (5 s)    block row 29/40 (6 s)    block row 30/40 (6 s)    block row 31/40 (6 s)    block row 32/40 (6 s)    block row 33/40 (6 s)    block row 34/40 (6 s)    block row 35/40 (6 s)    block row 36/40 (7 s)    block row 37/40 (7 s)    block row 38/40 (7 s)    block row 39/40 (7 s)    block row 40/40 (7 s)Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+Error in sys.excepthook:
+
+Original exception was:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+  counting 36124_tc-maize-second_maize_2020-07-29_2021-01-09_classification.tif
+    block row 1/40 (2 s)    block row 2/40 (2 s)    block row 3/40 (2 s)    block row 4/40 (2 s)    block row 5/40 (2 s)    block row 6/40 (3 s)    block row 7/40 (3 s)    block row 8/40 (3 s)    block row 9/40 (3 s)    block row 10/40 (3 s)    block row 11/40 (3 s)    block row 12/40 (3 s)    block row 13/40 (3 s)    block row 14/40 (4 s)    block row 15/40 (4 s)    block row 16/40 (4 s)    block row 17/40 (4 s)    block row 18/40 (4 s)    block row 19/40 (4 s)    block row 20/40 (4 s)    block row 21/40 (4 s)    block row 22/40 (5 s)    block row 23/40 (5 s)    block row 24/40 (5 s)    block row 25/40 (5 s)    block row 26/40 (5 s)    block row 27/40 (5 s)    block row 28/40 (5 s)    block row 29/40 (6 s)    block row 30/40 (6 s)    block row 31/40 (6 s)    block row 32/40 (6 s)    block row 33/40 (6 s)    block row 34/40 (6 s)    block row 35/40 (7 s)    block row 36/40 (7 s)    block row 37/40 (7 s)    block row 38/40 (7 s)    block row 39/40 (7 s)    block row 40/40 (7 s)Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+
+Done. See outputs/04_inspection_worldcereal.md

@@ -1,0 +1,50 @@
+
+CHELSA
+  200/992 files read
+  400/992 files read
+  600/992 files read
+  800/992 files read
+  all 992 files share the template grid
+  [MEDIUM] CHELSA: 'bio': declared nodata differs between files (0.0, 2147483647.0, 3.4028234663852886e+38, 65535.0, nan); preprocessing must set nodata explicitly (65535) instead of trusting the file
+  [MEDIUM] CHELSA: 'pr': declared nodata differs between files (65535.0, nan); preprocessing must set nodata explicitly (65535) instead of trusting the file
+  [MEDIUM] CHELSA: 'tasmax': declared nodata differs between files (65535.0, nan); preprocessing must set nodata explicitly (65535) instead of trusting the file
+  [MEDIUM] CHELSA: 'tasmin': declared nodata differs between files (65535.0, nan); preprocessing must set nodata explicitly (65535) instead of trusting the file
+  [HIGH] CHELSA: 32 files declare nodata=0 but contain real zeros in Kenya (worst: fcf up to 686,034 cells, ngd10 up to 614 cells); reading them with nodata=0 would delete valid dry/zero cells
+  [MEDIUM] CHELSA: 65535 (fill or uint16 saturation) inside Kenya: bio12 in 2 files (max 81 cells), gdd10 in 16 files (max 66 cells)
+  [MEDIUM] CHELSA: chelsa\1981-2010\bio\CHELSA_bio12_1981-2010_V.2.1.tif: range 129.4..4803.6 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\GFDL-ESM4\ssp126\bio\CHELSA_bio12_2041-2070_gfdl-esm4_ssp126_V.2.1.tif: range 136.0..4835.7 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\GFDL-ESM4\ssp370\bio\CHELSA_bio12_2041-2070_gfdl-esm4_ssp370_V.2.1.tif: range 140.8..4860.1 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\GFDL-ESM4\ssp585\bio\CHELSA_bio12_2041-2070_gfdl-esm4_ssp585_V.2.1.tif: range 132.2..4906.0 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\IPSL-CM6A-LR\ssp126\bio\CHELSA_bio12_2041-2070_ipsl-cm6a-lr_ssp126_V.2.1.tif: range 142.7..4877.3 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\IPSL-CM6A-LR\ssp370\bio\CHELSA_bio12_2041-2070_ipsl-cm6a-lr_ssp370_V.2.1.tif: range 153.2..5076.4 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\IPSL-CM6A-LR\ssp585\bio\CHELSA_bio12_2041-2070_ipsl-cm6a-lr_ssp585_V.2.1.tif: range 156.7..5040.9 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\MPI-ESM1-2-HR\ssp126\bio\CHELSA_bio12_2041-2070_mpi-esm1-2-hr_ssp126_V.2.1.tif: range 143.5..4952.2 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\MPI-ESM1-2-HR\ssp370\bio\CHELSA_bio12_2041-2070_mpi-esm1-2-hr_ssp370_V.2.1.tif: range 141.5..4814.5 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\MPI-ESM1-2-HR\ssp585\bio\CHELSA_bio12_2041-2070_mpi-esm1-2-hr_ssp585_V.2.1.tif: range 158.6..5241.8 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\MRI-ESM2-0\ssp126\bio\CHELSA_bio12_2041-2070_mri-esm2-0_ssp126_V.2.1.tif: range 125.2..4849.4 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\MRI-ESM2-0\ssp370\bio\CHELSA_bio12_2041-2070_mri-esm2-0_ssp370_V.2.1.tif: range 122.8..4909.0 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\MRI-ESM2-0\ssp585\bio\CHELSA_bio12_2041-2070_mri-esm2-0_ssp585_V.2.1.tif: range 127.8..4822.4 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\UKESM1-0-LL\ssp126\bio\CHELSA_bio12_2041-2070_ukesm1-0-ll_ssp126_V.2.1.tif: range 184.3..6013.3 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\UKESM1-0-LL\ssp370\bio\CHELSA_bio12_2041-2070_ukesm1-0-ll_ssp370_V.2.1.tif: range 189.7..6548.9 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\UKESM1-0-LL\ssp370\bio\CHELSA_bio1_2041-2070_ukesm1-0-ll_ssp370_V.2.1.tif: range 3.6..35.4 outside -5..35
+  [MEDIUM] CHELSA: chelsa\2041-2070\UKESM1-0-LL\ssp585\bio\CHELSA_bio12_2041-2070_ukesm1-0-ll_ssp585_V.2.1.tif: range 206.4..6552.3 outside 0..4000
+  [MEDIUM] CHELSA: chelsa\2041-2070\UKESM1-0-LL\ssp585\bio\CHELSA_bio1_2041-2070_ukesm1-0-ll_ssp585_V.2.1.tif: range 3.8..35.7 outside -5..35
+
+SoilGrids
+  CRS PROJCS["Interrupted_Goode_Homolosine",GEOGCS[..., 250 m, 3942x4675
+  [INFO] SoilGrids: file metadata says scale=1.0 but values are integer-coded; ISRIC factors applied (e.g. pH/10, clay g/kg/10 -> %)
+  [MEDIUM] SoilGrids: up to 2.3% of Kenya cells missing (water bodies, urban, rock)
+
+MODIS NDVI
+  h21v08: 230 composites, 1,321,586 Kenya pixels, 463 m
+  h21v09: 230 composites, 989,259 Kenya pixels, 463 m
+  h22v08: 230 composites, 260,362 Kenya pixels, 463 m
+  h22v09: 230 composites, 170,811 Kenya pixels, 463 m
+  all tile-years have 23 composites
+
+Copernicus DEM
+  111 tiles, Kenya area not covered by any tile: 0.00 km2
+  [INFO] DEM: no nodata declared; ocean is represented by missing tiles, so none needed
+  [INFO] DEM: Copernicus DEM is a surface model (includes tree canopy/buildings), heights above EGM2008 geoid; Kenya range -1..5881 m
+
+Done. See outputs/05_inspection_predictors.md

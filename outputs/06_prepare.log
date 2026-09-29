@@ -1,0 +1,154 @@
+AEZs: 12048, 31114, 36124; overlap zone 3.375 deg2
+  AEZ 12048
+    block row 1/98 (3 s)    block row 2/98 (3 s)    block row 3/98 (3 s)    block row 4/98 (3 s)    block row 5/98 (3 s)    block row 6/98 (3 s)    block row 7/98 (3 s)    block row 8/98 (3 s)    block row 9/98 (4 s)    block row 10/98 (4 s)    block row 11/98 (4 s)    block row 12/98 (4 s)    block row 13/98 (4 s)    block row 14/98 (4 s)    block row 15/98 (4 s)    block row 16/98 (4 s)    block row 17/98 (5 s)    block row 18/98 (5 s)    block row 19/98 (5 s)    block row 20/98 (5 s)    block row 21/98 (5 s)    block row 22/98 (7 s)    block row 23/98 (7 s)    block row 24/98 (7 s)    block row 25/98 (8 s)    block row 26/98 (8 s)    block row 27/98 (8 s)    block row 28/98 (8 s)    block row 29/98 (8 s)    block row 30/98 (9 s)    block row 31/98 (10 s)    block row 32/98 (10 s)    block row 33/98 (11 s)    block row 34/98 (11 s)    block row 35/98 (11 s)    block row 36/98 (11 s)    block row 37/98 (11 s)    block row 38/98 (12 s)    block row 39/98 (12 s)    block row 40/98 (13 s)    block row 41/98 (13 s)    block row 42/98 (14 s)    block row 43/98 (14 s)    block row 44/98 (14 s)    block row 45/98 (14 s)    block row 46/98 (15 s)    block row 47/98 (15 s)    block row 48/98 (16 s)    block row 49/98 (16 s)    block row 50/98 (17 s)    block row 51/98 (17 s)    block row 52/98 (17 s)    block row 53/98 (18 s)    block row 54/98 (21 s)    block row 55/98 (21 s)    block row 56/98 (21 s)    block row 57/98 (22 s)    block row 58/98 (22 s)    block row 59/98 (23 s)    block row 60/98 (23 s)    block row 61/98 (24 s)    block row 62/98 (26 s)    block row 63/98 (26 s)    block row 64/98 (27 s)    block row 65/98 (27 s)    block row 66/98 (28 s)    block row 67/98 (28 s)    block row 68/98 (28 s)    block row 69/98 (28 s)    block row 70/98 (31 s)    block row 71/98 (31 s)    block row 72/98 (31 s)    block row 73/98 (31 s)    block row 74/98 (32 s)    block row 75/98 (32 s)    block row 76/98 (32 s)    block row 77/98 (32 s)    block row 78/98 (35 s)    block row 79/98 (35 s)    block row 80/98 (35 s)    block row 81/98 (35 s)    block row 82/98 (36 s)    block row 83/98 (36 s)    block row 84/98 (36 s)    block row 85/98 (36 s)    block row 86/98 (38 s)    block row 87/98 (39 s)    block row 88/98 (39 s)    block row 89/98 (39 s)    block row 90/98 (39 s)    block row 91/98 (40 s)    block row 92/98 (40 s)    block row 93/98 (40 s)    block row 94/98 (42 s)    block row 95/98 (42 s)    block row 96/98 (43 s)    block row 97/98 (43 s)    block row 98/98 (43 s)Error in sys.excepthook:
+Error in sys.excepthook:
+
+Original exception was:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+  AEZ 31114
+    block row 1/82 (5 s)    block row 2/82 (5 s)    block row 3/82 (5 s)    block row 4/82 (5 s)    block row 5/82 (5 s)    block row 6/82 (5 s)    block row 7/82 (5 s)    block row 8/82 (5 s)    block row 9/82 (8 s)    block row 10/82 (8 s)    block row 11/82 (8 s)    block row 12/82 (8 s)    block row 13/82 (8 s)    block row 14/82 (8 s)    block row 15/82 (8 s)    block row 16/82 (8 s)    block row 17/82 (11 s)    block row 18/82 (11 s)    block row 19/82 (11 s)    block row 20/82 (11 s)    block row 21/82 (11 s)    block row 22/82 (11 s)    block row 23/82 (11 s)    block row 24/82 (11 s)    block row 25/82 (13 s)    block row 26/82 (13 s)    block row 27/82 (13 s)    block row 28/82 (13 s)    block row 29/82 (13 s)    block row 30/82 (13 s)    block row 31/82 (14 s)    block row 32/82 (14 s)    block row 33/82 (16 s)    block row 34/82 (16 s)    block row 35/82 (16 s)    block row 36/82 (16 s)    block row 37/82 (16 s)    block row 38/82 (16 s)    block row 39/82 (17 s)    block row 40/82 (17 s)    block row 41/82 (18 s)    block row 42/82 (18 s)    block row 43/82 (18 s)    block row 44/82 (18 s)    block row 45/82 (18 s)    block row 46/82 (18 s)    block row 47/82 (19 s)    block row 48/82 (19 s)    block row 49/82 (20 s)    block row 50/82 (20 s)    block row 51/82 (20 s)    block row 52/82 (20 s)    block row 53/82 (20 s)    block row 54/82 (20 s)    block row 55/82 (21 s)    block row 56/82 (21 s)    block row 57/82 (22 s)    block row 58/82 (22 s)    block row 59/82 (22 s)    block row 60/82 (22 s)    block row 61/82 (22 s)    block row 62/82 (22 s)    block row 63/82 (23 s)    block row 64/82 (23 s)    block row 65/82 (23 s)    block row 66/82 (24 s)    block row 67/82 (24 s)    block row 68/82 (24 s)    block row 69/82 (24 s)    block row 70/82 (24 s)    block row 71/82 (24 s)    block row 72/82 (24 s)    block row 73/82 (24 s)    block row 74/82 (24 s)    block row 75/82 (24 s)    block row 76/82 (24 s)    block row 77/82 (24 s)    block row 78/82 (24 s)    block row 79/82 (25 s)    block row 80/82 (25 s)    block row 81/82 (25 s)    block row 82/82 (25 s)Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+  AEZ 36124
+    block row 1/40 (3 s)    block row 2/40 (3 s)    block row 3/40 (3 s)    block row 4/40 (3 s)    block row 5/40 (3 s)    block row 6/40 (3 s)    block row 7/40 (3 s)    block row 8/40 (3 s)    block row 9/40 (4 s)    block row 10/40 (4 s)    block row 11/40 (4 s)    block row 12/40 (4 s)    block row 13/40 (4 s)    block row 14/40 (4 s)    block row 15/40 (4 s)    block row 16/40 (4 s)    block row 17/40 (4 s)    block row 18/40 (4 s)    block row 19/40 (4 s)    block row 20/40 (4 s)    block row 21/40 (4 s)    block row 22/40 (4 s)    block row 23/40 (4 s)    block row 24/40 (4 s)    block row 25/40 (4 s)    block row 26/40 (4 s)    block row 27/40 (4 s)    block row 28/40 (4 s)    block row 29/40 (4 s)    block row 30/40 (4 s)    block row 31/40 (4 s)    block row 32/40 (4 s)    block row 33/40 (4 s)    block row 34/40 (4 s)    block row 35/40 (4 s)    block row 36/40 (4 s)    block row 37/40 (5 s)    block row 38/40 (5 s)    block row 39/40 (5 s)    block row 40/40 (5 s)Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+Error in sys.excepthook:
+
+Original exception was:
+
+  pixels per 1 km cell ~10,000; cells over capacity: 10
+
+Done. See outputs/06_outcome_summary.md

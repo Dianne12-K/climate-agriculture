@@ -1,0 +1,14 @@
+cells 94,318 (training 86,570); sets: P1_climate 12 vars; P2_climate+soil+terrain 21 vars
+  P1_climate               GLM fitted + 16 scenarios predicted (2 s)
+  P1_climate               GAM fitted + 16 scenarios predicted (8 s)
+  P1_climate               RF  fitted + 16 scenarios predicted (8 s)
+  P1_climate               XGB fitted + 16 scenarios predicted (4 s)
+  P2_climate+soil+terrain  GLM fitted + 16 scenarios predicted (2 s)
+  P2_climate+soil+terrain  GAM fitted + 16 scenarios predicted (12 s)
+  P2_climate+soil+terrain  RF  fitted + 16 scenarios predicted (21 s)
+  P2_climate+soil+terrain  XGB fitted + 16 scenarios predicted (6 s)
+  SSP1-2.6: median change -0.013, GCM share of variance 20%
+  SSP3-7.0: median change -0.024, GCM share of variance 20%
+  SSP5-8.5: median change -0.030, GCM share of variance 22%
+
+Done in 2.8 min. See outputs/10_future_projections.md

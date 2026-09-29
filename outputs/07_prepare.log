@@ -1,0 +1,38 @@
+
+A. Climate
+  baseline: 29 bands
+  GFDL-ESM4_ssp126: 29 bands
+  GFDL-ESM4_ssp370: 29 bands
+  GFDL-ESM4_ssp585: 29 bands
+  IPSL-CM6A-LR_ssp126: 29 bands
+  IPSL-CM6A-LR_ssp370: 29 bands
+  IPSL-CM6A-LR_ssp585: 29 bands
+  MPI-ESM1-2-HR_ssp126: 29 bands
+  MPI-ESM1-2-HR_ssp370: 29 bands
+  MPI-ESM1-2-HR_ssp585: 29 bands
+  MRI-ESM2-0_ssp126: 29 bands
+  MRI-ESM2-0_ssp370: 29 bands
+  MRI-ESM2-0_ssp585: 29 bands
+  UKESM1-0-LL_ssp126: 29 bands
+  UKESM1-0-LL_ssp370: 29 bands
+  UKESM1-0-LL_ssp585: 29 bands
+
+B. Soil
+  10 bands: bdod_0_30, cec_0_30, cfvo_0_30, clay_0_30, sand_0_30, silt_0_30, nitrogen_0_30, phh2o_0_30, soc_0_30, awc_mm
+
+C. NDVI
+  h21v08 done
+  h21v09 done
+  h22v08 done
+  h22v09 done
+  17 bands; Kenya cells with <10 cloud-free MAM observations (of ~60): 1.1%
+
+D. Terrain
+  20/111 tiles
+  40/111 tiles
+  60/111 tiles
+  80/111 tiles
+  100/111 tiles
+  elevation, slope_deg, elevation_sd
+
+Done in 20.2 min. See outputs/07_predictors_summary.md

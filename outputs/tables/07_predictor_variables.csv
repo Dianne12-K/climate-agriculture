@@ -1,0 +1,48 @@
+name,group,units,description,scenario_dependent
+bio1,climate,C,Annual mean temperature,True
+bio2,climate,C,Mean diurnal range,True
+bio3,climate,%,Isothermality,True
+bio4,climate,C x100,Temperature seasonality (SD x100),True
+bio5,climate,C,Max temperature of warmest month,True
+bio6,climate,C,Min temperature of coldest month,True
+bio7,climate,C,Temperature annual range,True
+bio8,climate,C,Mean temperature of wettest quarter,True
+bio9,climate,C,Mean temperature of driest quarter,True
+bio10,climate,C,Mean temperature of warmest quarter,True
+bio11,climate,C,Mean temperature of coldest quarter,True
+bio12,climate,mm,Annual precipitation,True
+bio13,climate,mm,Precipitation of wettest month,True
+bio14,climate,mm,Precipitation of driest month,True
+bio15,climate,%,Precipitation seasonality (CV),True
+bio16,climate,mm,Precipitation of wettest quarter,True
+bio17,climate,mm,Precipitation of driest quarter,True
+bio18,climate,mm,Precipitation of warmest quarter,True
+bio19,climate,mm,Precipitation of coldest quarter,True
+gdd10,climate,C day,Growing degree days > 10 C,True
+gsl,climate,days,Growing season length,True
+gsp,climate,mm,Growing season precipitation,True
+gst,climate,C,Growing season mean temperature,True
+ngd10,climate,days,Number of growing degree days > 10 C,True
+pr_mam,climate,mm,Long-rains rainfall (Mar-May),True
+pr_ond,climate,mm,Short-rains rainfall (Oct-Dec),True
+tmax_mam,climate,C,"Mean daily max temperature, Mar-May",True
+tmax_ond,climate,C,"Mean daily max temperature, Oct-Dec",True
+hot_months_tmax30,climate,months,Months with mean Tmax > 30 C,True
+bdod_0_30,soil,kg/dm3,Bulk density,False
+cec_0_30,soil,cmol(c)/kg,Cation exchange capacity,False
+cfvo_0_30,soil,vol %,Coarse fragments,False
+clay_0_30,soil,%,Clay,False
+sand_0_30,soil,%,Sand,False
+silt_0_30,soil,%,Silt,False
+nitrogen_0_30,soil,g/kg,Total nitrogen,False
+phh2o_0_30,soil,pH,pH in water,False
+soc_0_30,soil,g/kg,Soil organic carbon,False
+awc_mm,soil,mm,Available water capacity 0-30 cm (Saxton-Rawls),False
+ndvi_mam,ndvi,-,NDVI long rains,False
+ndvi_ond,ndvi,-,NDVI short rains,False
+ndvi_jf,ndvi,-,NDVI dry season (Jan-Feb),False
+ndvi_mean,ndvi,-,NDVI annual mean,False
+ndvi_amplitude,ndvi,-,NDVI seasonal amplitude,False
+elevation,terrain,m,Mean elevation,False
+slope_deg,terrain,deg,Mean slope (90 m),False
+elevation_sd,terrain,m,Elevation SD within cell (ruggedness),False
