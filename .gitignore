@@ -1,6 +1,12 @@
 # Raw downloads (~7 GB) - re-create with analysis/01-03 and the KNBS links in README.md
 data/
 
+# Processed layers (~1.1 GB) - re-create by running analysis/04-11 in order (see README.md)
+processed/
+
+# Zip archives (e.g. data.zip, processed.zip) - too large for GitHub
+*.zip
+
 # Local Python environment - re-create with: python -m venv .venv && pip install -r requirements.txt
 .venv/
 __pycache__/
