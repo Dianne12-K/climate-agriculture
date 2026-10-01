@@ -230,7 +230,8 @@ conditional suitability (cropland only); label noise in satellite-derived outcom
 ## Deliverables
 
 - `outputs/report.md`: methods, results, limitations, conclusion (workflow step 8).
-- `outputs/abstract_draft.md`: AgMIP11 abstract draft 1 (~290 words).
+- `outputs/abstract_draft.md`: AgMIP11 abstract draft 2 (~306 words).
+- `outputs/literature_review.md`: 53 verified references, what is new vs established, suggested framing.
 
 ## Possible further work
 

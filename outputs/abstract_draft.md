@@ -1,4 +1,4 @@
-# AgMIP11 abstract - draft 1
+# AgMIP11 abstract - draft 2
 
 **Theme:** 3. Model and Data Innovations (secondary: 1. Focus on Africa; 4. Rethinking Future Pathways)
 
@@ -7,8 +7,10 @@
 **Abstract (~300 words; check the submission portal for the word limit)**
 
 Machine-learning suitability models are increasingly used to map where crops may gain
-or lose climatic suitability. Uncertainty is usually reported only as the spread between
-climate models. We asked how much the choice of algorithm and of predictor data adds.
+or lose climatic suitability. In ecology, the choice of distribution-modelling algorithm
+is a known major source of projection uncertainty, but this has rarely been quantified for
+crop suitability. We asked how much algorithm and predictor-data choices contribute
+relative to climate-model spread.
 
 We trained models on ESA WorldCereal 2021 maize maps, aggregated to maize share of
 cropland at ~1 km for 94,340 Kenyan cells. First, we validated the maps against county
