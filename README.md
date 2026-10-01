@@ -61,6 +61,7 @@ All sources are free to download without a login.
 | MODIS NDVI | MOD13A1 v6.1, 16-day, 2012-2021 | 500 m | [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/modis-13A1-061) | Public domain (NASA); Didan 2021 |
 | Copernicus DEM | GLO-90 | 90 m | [AWS open data](https://registry.opendata.aws/copernicus-dem/) | (c) DLR / Airbus, provided under COPERNICUS by the EU and ESA |
 | Admin boundaries | GADM 4.1, Kenya levels 0-1 | vector | [gadm.org](https://gadm.org) | free for academic use |
+| CHIRPS rainfall | v3.0 monthly, 1991-2021 (Kenya clip) | 0.05 deg (~5 km) | [CHC UCSB](https://data.chc.ucsb.edu/products/CHIRPS/v3.0/) | see CHC terms of use; Funk et al. 2015, *Sci. Data* 2:150066 |
 | County maize statistics | KNBS NAPR 2024 (2019-2023) and 2025 (2020-2024), Annex 1 | county | [knbs.or.ke](https://www.knbs.or.ke) | KNBS; administrative data validated with MoALD |
 
 Download manifests with every source URL are in `outputs/tables/02_download_manifest.csv`
@@ -84,6 +85,7 @@ Each script writes a Markdown report to `outputs/`.
 | 09 | `09_model_comparison.py` | Collinearity, spatial CV, 4 predictor sets x 4 algorithms; `--quick` = smoke test | ~30 min | `09_model_comparison.md` |
 | 10 | `10_future_projections.py` | 40-member ensemble per SSP, change maps, uncertainty decomposition, MESS, KNBS check | ~3 min | `10_future_projections.md` |
 | 11 | `11_ndvi_leakage_test.py` | Does NDVI see the crop itself? NDVI variants + stratification by cropland share | ~5 min | `11_ndvi_leakage_test.md` |
+| 12 | `12_drought_bias_test.py` | Downloads CHIRPS v3 rainfall; tests whether the single 2021 maize year carries a drought imprint | ~5 min | `12_drought_bias_test.md` |
 
 Helpers: `common.py` (paths, PROJ fix, template grid, Markdown tables),
 `knbs_parse.py` (reads the rotated KNBS PDF tables), `modeling.py` (the four
@@ -187,6 +189,14 @@ Each decision was proposed after inspection and approved before implementation.
 - County check vs KNBS: predicted maize area rho = 0.65 (WorldCereal 0.63). In the excluded
   counties the model does not recover the missing maize (median ratio 0.07 of KNBS),
   because predicted area uses WorldCereal's cropland mask, which also misses these farms.
+
+**Single-year outcome (script 12)**
+
+- 2021 was a typical maize year nationally (KNBS 2.17 M ha; 2019-2024 range 2.11-2.43) and the
+  county pattern is stable (rho = 0.97 vs other years); dry pastoral counties had unusually little maize.
+- On cropland the 2021 seasons were near normal (CHIRPS 0.97 x 1991-2020 normal). Model errors are
+  unrelated to 2021 rainfall (rho -0.03 to -0.04); adding the anomaly adds only +0.013-0.015 R2.
+  No evidence of a systematic drought imprint; Laikipia is the one dry county possibly under-estimated.
 
 ## Known data issues (see the inspection reports)
 

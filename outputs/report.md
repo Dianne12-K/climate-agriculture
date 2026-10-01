@@ -160,6 +160,36 @@ temperature (bio1), rainfall seasonality (bio15), short-rains rainfall and dry-s
 - **Excluded counties:** predicted area is still only 7% of KNBS (median), because the
   WorldCereal cropland mask also misses these farms.
 
+### 3.4 Robustness: a single-year outcome
+The maize map covers one year (2021), while the climate predictors are 1981–2010
+normals. A suitability model learns from differences between places, so one year
+works if that year is typical. Two checks:
+
+- **KNBS 2019–2024:**
+  - **Nationally:** 2021 was an ordinary year (2.17 M ha; other years 2.11–2.43 M ha).
+  - **Pattern:** the county pattern is very stable (2021 vs the mean of the other years:
+    ρ = 0.97).
+  - **Dry counties:** twelve counties had less than 80% of their usual maize area in 2021,
+    mostly dry, largely pastoral ones (Kajiado 18%, Wajir 30%, Turkana 32%, Isiolo 41%,
+    Marsabit 50%) [12_drought_bias_test.md].
+- **CHIRPS v3 rainfall for the 2021 maize seasons** (Oct–Dec 2020 + Mar–May 2021) against
+  the 1991–2020 normal:
+  - **On cropland the seasons were near normal:** 0.97 × normal, cropland-weighted, with
+    14% of cropland cells below 80%. The 2020–21 drought hit mainly the north-east, where
+    there is little cropland.
+  - **Model errors are unrelated to 2021 rainfall:** spatial-CV residuals of RF and XGBoost
+    (P2 set) show ρ = −0.03 to −0.04 overall and in every rainfall tercile. So drier cells
+    do not have systematically less maize than climate normals predict.
+  - **Small skill gain from knowing 2021 rainfall:** adding the 2021 anomaly as a predictor
+    raises R² by +0.013 (RF, 5/5 folds) and +0.015 (XGBoost, 4/5 folds). This is small and
+    may partly reflect spatial information rather than drought.
+  - **Laikipia is the exception:** a "normal-year" counterfactual with that model is not
+    cleanly interpretable, because suitability also shifts in counties that were wetter
+    than normal in 2021. The one dry, marginal county where it suggests a sizeable
+    under-estimate is Laikipia (72% of normal rain; +0.19 maize share).
+- **Conclusion of the check:** no evidence that the 2021 snapshot systematically biased
+  the outcome on cropland. The single year remains a limitation (below).
+
 ## 4. Limitations and methodological issues
 
 1. **Label errors in the outcome.** Satellite-derived maize maps miss smallholder,
@@ -192,6 +222,13 @@ temperature (bio1), rainfall seasonality (bio15), short-rains rainfall and dry-s
    - Only one block size and one set of hyper-parameters were tested.
 10. **Static inputs.** Soil and terrain are held constant; CO₂ fertilisation, adaptation
     (new varieties, planting dates) and irrigation are not represented.
+11. **Single-year outcome and space-for-time.** The maize map is one year (2021). Checks
+    against KNBS 2019–2024 and CHIRPS rainfall show no systematic drought imprint on
+    cropland (section 3.4). But a second year of maize maps is not available, and dry
+    pastoral counties had unusually little maize in 2021. More fundamentally, projections
+    assume the spatial relationship between climate and maize seen today holds in
+    2041–2070 (space-for-time substitution). This cannot be tested with six years of
+    county statistics.
 
 ## 5. Conclusion
 
